@@ -1,0 +1,8 @@
+.env
+
+# Sensitive and temporary files added by Akshay
+.env
+/config/master.key
+/log/*
+/tmp/*
+/storage/*
